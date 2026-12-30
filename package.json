@@ -1,0 +1,27 @@
+{
+  "name": "@amppire/agent-circuit",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./schema.sql": "./sql/schema.sql"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "sql",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "pg": "^8.23.1"
+  }
+}
